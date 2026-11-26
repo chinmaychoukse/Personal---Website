@@ -106,8 +106,8 @@ Search `index.html` for **`IMAGE SWAP`**. Each comment says what the image is fo
 | `images/favicon.svg` | The little icon in the browser tab (optional) | Square |
 
 To swap an image:
-1. Copy your photo into the `images` folder, e.g. `images/profile.jpg`.
-2. In `index.html`, change `src="images/profile-placeholder.svg"` to `src="images/profile.jpg"`.
+1. Copy your new picture into the `images` folder, e.g. `images/project-1.jpg`.
+2. In `index.html`, change the matching `src="images/project-1.svg"` to `src="images/project-1.jpg"`.
 3. Update the `alt="…"` text so it describes your picture (screen readers read this aloud).
 
 File names are case-sensitive on Netlify: `Profile.JPG` and `profile.jpg` are different files. Lowercase names with no spaces are safest.
