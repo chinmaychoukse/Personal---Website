@@ -96,12 +96,12 @@ Only change the words between the tags. For example, in `<h1>Chinmay Choukse</h1
 The current text is a **first draft based on your background**. Check every line, especially numbers, before you publish.
 
 ### Images
-Search `index.html` for **`IMAGE SWAP`**. Every placeholder image says what it's for.
+Search `index.html` for **`IMAGE SWAP`**. Each comment says what the image is for.
 
 | Placeholder file | Replace with | Ideal size |
 |---|---|---|
-| `images/profile-placeholder.svg` | Your headshot | Square, at least 600 × 600 px |
-| `images/project-1-placeholder.svg` (up to 6) | A screenshot or picture for each project | 16:9, e.g. 1200 × 675 px |
+| `images/profile.jpg` | Your headshot (already added) | Square, at least 600 × 600 px |
+| `images/project-1.svg` to `project-6.svg` | Illustrations for each project card. Swap in a screenshot or a free photo from unsplash.com if you like | 16:9, e.g. 1200 × 675 px |
 | `images/og-image.png` | The picture shown when someone shares your link | Exactly 1200 × 630 px |
 | `images/favicon.svg` | The little icon in the browser tab (optional) | Square |
 
